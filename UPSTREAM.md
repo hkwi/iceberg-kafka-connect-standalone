@@ -1,6 +1,6 @@
 # Upstream Apache Iceberg Snapshot
 
 - Repository: apache/iceberg
-- Ref: origin/main
-- Commit: cdeb84d341631b0c89a4defc61f38eccf5768cea
+- Ref: main
+- Commit: 420032016591094ebc0b4c7ac072b50d4b184a30
 - Source path: kafka-connect/
